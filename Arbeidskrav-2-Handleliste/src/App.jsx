@@ -4,7 +4,7 @@ import ShoppingList from "./components/ShoppingList"
 
 const startVarer = [
   { id: 1, name: 'Melk', quantity: 2, bought: false},
-  { id: 2, name: 'Brød', quantity: 1, bought: true},
+  { id: 2, name: 'Egg', quantity: 1, bought: true},
 ]
 
 function App() {

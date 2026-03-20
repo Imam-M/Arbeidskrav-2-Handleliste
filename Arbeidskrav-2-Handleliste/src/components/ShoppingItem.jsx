@@ -1,12 +1,15 @@
+//viser en enkelt vare i listen
 function ShoppingItem({ vare, toggleKjøpt, endreAntall }) {
     return (
-        <li className={vare.bought ? 'bought' : ''}>
+        <li>
+            {/* checkbox for å toggle varen som er kjøpt */}
             <input
                 type="checkbox"
                 checked={vare.bought}
                 onChange={() => toggleKjøpt(vare.id)}
             ></input>
             <span>{vare.name}</span>
+            {/* Tallfelt for å endre tallet i listen på en vare */}
             <input
                 type="number"
                 value={vare.quantity}
@@ -19,3 +22,5 @@ function ShoppingItem({ vare, toggleKjøpt, endreAntall }) {
         </li>
     )
 }
+
+export default ShoppingItem
